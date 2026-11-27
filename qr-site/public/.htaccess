@@ -1,0 +1,5 @@
+# Serve this static export directly through Apache, independently of the
+# Passenger application mounted at the domain root.
+PassengerEnabled off
+DirectoryIndex index.html
+Options -Indexes
